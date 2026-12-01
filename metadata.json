@@ -1,0 +1,6 @@
+{
+  "name": "Logic Adventure",
+  "description": "Game petualangan investigasi detektif dan puzzle Logika Matematika untuk mahasiswa PGMI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
